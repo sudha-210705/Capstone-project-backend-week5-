@@ -1,0 +1,119 @@
+POST http://localhost:4000/user-api/users
+Content-Type: application/json
+
+{
+ "firstName":"Ramya",
+ "lastName":"Test",
+ "email":"ramya23.2@gmail.com",
+ "password":"author@123",
+ "profileImageUrl":"https://example.com/avatar.png"
+}
+
+
+
+
+
+###
+POST http://localhost:4000/author-api/
+Content-Type: application/json
+
+{
+   "firstName":"acyuth",
+    "lastName":"ravika",
+    "email":"achyu.2@gmail.com",
+    "password":"author12@123",
+    "profileImageUrl":"https://example.com/avtars/author.png" 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+###
+POST http://localhost:4000/author-api/articles
+Content-Type: application/json
+
+{
+    "author":"69896df06cd10f0c49ab924b",
+    "title":"test1 article",
+    "category":"programming",
+    "content":"This is my test article content"
+}
+
+
+###
+POST http://localhost:4000/common-api/login
+Content-Type: application/json
+
+{
+  "email": "ramya.2@gmail.com",
+  "password": "author@123"
+ 
+}
+
+
+
+
+
+###
+GET http://localhost:4000/author-api/articles/69896df06cd10f0c49ab924b
+
+
+###
+PUT http://localhost:4000/author-api/articles
+Content-Type: application/json
+
+{
+    "author":"69896df06cd10f0c49ab924b",
+    "title":"test3 article",
+    "category":"programming",
+    "content":"This is my test article content"
+}
+
+
+
+###
+GET http://localhost:4000/user-api/articles/69896db36cd10f0c49ab9249
+
+
+
+
+
+### for logout
+GET http://localhost:4000/common-api/logout
+
+
+
+
+### test route
+GET http://localhost:4000/hello
+
+### to block the user
+PUT http://localhost:4000/admin-api/block/698aa74a47afaf7d0e1c288d
+
+
+### to unblock user
+PUT http://localhost:4000/admin-api/unblock/698aa74a47afaf7d0e1c288d
+
+
+
+###
+PUT http://localhost:4000/common-api/change-password
+Content-Type: application/json
+
+{
+    "email":"anurag32.2@gmail.com",
+    "currentPassword":"Usesr@123",
+    "newPassword":"admin@1234"
+
+}
+
+
